@@ -2,6 +2,8 @@
 
 A 3D boss-fight game that runs in your browser. Play as a sorcerer facing a giant Titan, using spells, dodges and combos.
 
+**▶ [Play the game](https://sharable.link/d38w43d6)**
+
 **Content warning:** this game has bloody, violent finishing scenes.
 
 ## Features
