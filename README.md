@@ -23,9 +23,9 @@ A 3D boss-fight game that runs in your browser. Play as a sorcerer facing a gian
 A keyboard is required. Touch controls aren’t supported yet.
 
 ## Built with
-HTML, JavaScript and three.js (r128), all in a single `index.html` file.
+HTML, JavaScript and three.js (r128), all in a single html file.
 
 ## Built by
-**Team Sarbath:** Shrish, Sanju Baiju, Ulrix and Nipun
+**Team Sarbath:** Shrish, Sanju Baiju, Ulrix and Nipun P N
 
 Christ College of Engineering, Irinjalakuda, Thrissur
