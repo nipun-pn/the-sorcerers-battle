@@ -26,6 +26,6 @@ A keyboard is required. Touch controls aren’t supported yet.
 HTML, JavaScript and three.js (r128), all in a single html file.
 
 ## Built by
-**Team Sarbath:** Shrish, Sanju Baiju, Ulrix and Nipun P N
+**Team Sarbath:** Shrish, Sanju Baiju, Nipun P N and Ulrix
 
 Christ College of Engineering, Irinjalakuda, Thrissur
